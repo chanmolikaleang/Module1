@@ -1,0 +1,190 @@
+/* Global Page Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    padding: 20px;
+}
+
+/* App Layout */
+.app {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #2d3436;
+}
+
+/* Buttons */
+button {
+    background: #0984e3;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #74b9ff;
+}
+
+/* Random Image Display */
+#image-container {
+    margin: 20px auto;
+    text-align: center;
+}
+
+#image-container img {
+    width: 400px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    margin-bottom: 10px;
+}
+
+#add-favorite {
+    margin-top: 10px;
+}
+
+/* Favorites Section */
+h3 {
+    margin-top: 30px;
+    font-size: 22px;
+    color: #2d3436;
+    text-align: center;
+}
+
+#favorites {
+    max-width: 900px;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.fav-item {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.fav-item img {
+    width: 130px;
+    border-radius: 10px;
+}
+
+.fav-item button {
+    margin-top: 8px;
+    background: #d63031;
+}
+
+.fav-item button:hover {
+    background: #ff7675;
+}
+
+/* Smooth Animations */
+img, button {
+    transition: 0.25s;
+}
+
+/* Image Card */
+.image-card {
+    background: white;
+    padding: 20px;
+    max-width: 450px;
+    margin: 20px auto;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.image-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+/* Add to Favorites Button */
+.fav-btn {
+    background: #10aaed; 
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.fav-btn:hover {
+    background: #636e72; 
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0);   }
+}
+
+.fav-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    justify-content: center;
+}
+
+.fav-buttons .update {
+    background: #04aa6d;
+    color: #065f46;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.fav-buttons .update:hover {
+    background: #04aa6d;
+    color: white;
+}
+
+.delete {
+    background: #d63031;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.delete:hover {
+    background: #ff7675;
+}
+
